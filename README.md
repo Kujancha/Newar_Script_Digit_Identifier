@@ -18,12 +18,12 @@ and documents from the 16th to 18th century.
 
  Following is a sample images from the dataset
 <ul>
-  <li>
    :<img width="157" height="188" alt="seven4" src="https://github.com/user-attachments/assets/361a1bfb-ddd0-4911-80d1-4f125d9a8c79" />
+  <li>
     This represents the digit 7. 
   </li>
+  <img width="235" height="288" alt="nine4" src="https://github.com/user-attachments/assets/a79b80ff-3353-4b2d-81fa-ebb5286cfc77" />
   <li>
-    <img width="235" height="288" alt="nine4" src="https://github.com/user-attachments/assets/a79b80ff-3353-4b2d-81fa-ebb5286cfc77" />
     This represnets the digit 9.
   </li>
 </ul>
@@ -34,7 +34,7 @@ MNSIT sample size.
 (on my defence, i previously had a lot more screenshot but i accidently deleted them lol and taking all those screenshots again is such a bore)
 
 <hr>
-# Following is what the sample looks like after augmentation
+**Following is what the sample looks like after augmentation**
 <img width="64" height="64" alt="five2_aug9" src="https://github.com/user-attachments/assets/034034f5-73f2-4725-8ed2-8c81d7e7bb37" />
 <img width="64" height="64" alt="five2_aug8" src="https://github.com/user-attachments/assets/92298503-d36f-478a-a69a-58c8ae246f11" />
 <br>
@@ -43,3 +43,12 @@ Above are two digits representing the number 5, a subset of the augmentation pro
 <br>
 
 <hr>
+To run the code you need the following libraries:
+<ul>
+ <li>numpy</li>
+ <li>opencv</li>
+ <li>tensorflow (if you want to play with the augment. Is not included in requirements.txt)</li>
+</ul>
+Simply run pip install -r requirements.txt on the terminal, which should install all requirements.
+Additionally, Jupyter Notebook can also be used to run the .ipynb file, else VSCode works fine too.
+
