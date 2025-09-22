@@ -59,4 +59,4 @@ for label in os.listdir(input_dir):
             save_path = os.path.join(output_class_dir, f"{base_name}_aug{j}.png")
             cv2.imwrite(save_path, aug_img)
 
-print("✅ Augmentation complete. Augmented images saved to:", output_dir)
+print(" Augmentation complete. Augmented images saved to:", output_dir)
